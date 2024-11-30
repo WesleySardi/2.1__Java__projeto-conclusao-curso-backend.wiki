@@ -31,6 +31,7 @@ public class DependentController {
 Centraliza a lógica de tratamento de exceções e erros.
 Garante que os erros sejam processados de forma consistente e retornados ao cliente com o formato esperado.
 
+```java
 @ControllerAdvice
 public class ExceptionHandler {
 
@@ -41,11 +42,13 @@ public class ExceptionHandler {
         );
     }
 }
+```
 
 3. Service
 Contém a lógica de negócio principal.
 Processa os dados recebidos pelo Controller, chama os Repositories para interagir com o banco de dados e retorna os resultados.
 
+```java
 @Service
 public class DependentService {
 
@@ -58,16 +61,18 @@ public class DependentService {
         return new Result("Dependent created successfully");
     }
 }
+```
 
 4. Repositories
 Responsável pela interação com o banco de dados.
 Utiliza a API do JPA para executar consultas e persistir dados.
 
+```java
 @Repository
 public interface DependentRepository extends JpaRepository<Dependent, Long> {
     Optional<Dependent> findByName(String name);
 }
-
+```
 
 Divisão de Pastas por Entidades
 O código está organizado em pastas separadas por entidades, cada uma contendo seus respectivos componentes (Controllers, Services, Repositories, etc.). As entidades incluem:
