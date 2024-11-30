@@ -206,11 +206,12 @@ public class DependentController {
         return ResponseEntity.ok(new StatusResponseViewModel<>(result, "Success", "Dependent registered", 200, true));
     }
 }
+```
 2. Handler
 Centraliza a lógica de tratamento de exceções e erros.
 Garante que os erros sejam processados de forma consistente e retornados ao cliente com o formato esperado.
 Exemplo:
-java
+```java
 Copiar código
 @ControllerAdvice
 public class ExceptionHandler {
@@ -222,12 +223,13 @@ public class ExceptionHandler {
         );
     }
 }
+```
 3. Service
 Contém a lógica de negócio principal.
 Processa os dados recebidos pelo Controller, chama os Repositories para interagir com o banco de dados e retorna os resultados.
 Exemplo:
-java
-Copiar código
+
+```java
 @Service
 public class DependentService {
 
@@ -240,29 +242,38 @@ public class DependentService {
         return new Result("Dependent created successfully");
     }
 }
+```
+
 4. Repositories
 Responsável pela interação com o banco de dados.
 Utiliza a API do JPA para executar consultas e persistir dados.
+
 Exemplo:
-java
-Copiar código
+
+```java
 @Repository
 public interface DependentRepository extends JpaRepository<Dependent, Long> {
     Optional<Dependent> findByName(String name);
 }
+```
+
 Divisão de Pastas por Entidades
+
 O código está organizado em pastas separadas por entidades, cada uma contendo seus respectivos componentes (Controllers, Services, Repositories, etc.). As entidades incluem:
 
-Dependent
-Responsible
-DeviceStorage
-Email
-Sms
-Notification
-ScanHistory
+1. Dependent
+2. Responsible
+3. DeviceStorage
+4. Email
+5. Sms
+6. Notification
+7. ScanHistory
+
 Exemplo de Estrutura de Pastas:
+
 css
-Copiar código
+
+```
 src/
 ├── main/
 │   ├── java/org/example/biomedbacktdd/
@@ -289,12 +300,14 @@ src/
 │   │   └── util/
 │   │       ├── Paths.java
 │   │       └── Roles.java
+```
+
 Segurança com JWT
 Todos os endpoints consomem um Token JWT providenciado por um serviço de autenticação externo. O Spring Security é configurado para validar o token e aplicar restrições de acesso com base nos papéis (Roles).
 
 Configuração de Segurança
-java
-Copiar código
+
+```
 http
     .authorizeRequests()
         .requestMatchers(Paths.DEP_ADMIN_PATH.getPath() + "/**",
@@ -302,13 +315,15 @@ http
         .requestMatchers(Paths.DEP_MANAGER_PATH.getPath() + "/**",
                          Paths.RES_MANAGER_PATH.getPath() + "/**").hasAnyRole(Roles.CUIDADOR.getRole(), Roles.ADMIN.getRole())
         .requestMatchers(Paths.RES_COMMONUSER_PATH.getPath() + "/**").hasAnyRole(Roles.RESPONSAVEL.getRole(), Roles.CUIDADOR.getRole(), Roles.ADMIN.getRole());
+```
+
 Classes Utilizadas no Spring Security
+
 Paths
 Define as rotas utilizadas no sistema, organizadas por entidade e tipo de permissão.
 
 Código:
-java
-Copiar código
+```java
 package org.example.biomedbacktdd.util;
 
 public enum Paths {
@@ -329,12 +344,13 @@ public enum Paths {
         return path;
     }
 }
+```
+
 Roles
 Define os papéis utilizados para controle de acesso no sistema.
 
 Código:
-java
-Copiar código
+```java
 package org.example.biomedbacktdd.util;
 
 public enum Roles {
@@ -352,11 +368,14 @@ public enum Roles {
         return role;
     }
 }
+```
+
 DTO de Retorno Padrão
+
 Todos os endpoints retornam respostas encapsuladas no StatusResponseViewModel. Isso garante uniformidade no formato das respostas enviadas ao front-end.
 
 Exemplo de DTO:
-
+```java
 public class StatusResponseViewModel<T> {
     private T responseContent;
     private String infoMessage;
@@ -366,14 +385,14 @@ public class StatusResponseViewModel<T> {
 
     // Getters, setters, constructors, equals, and hashCode...
 }
-
+```
 
 Conclusão
 A divisão modular e as práticas adotadas tornam o sistema mais:
 
-Organizado: Estrutura separada por responsabilidades e entidades.
-Seguro: Uso de JWT para autenticação e autorização.
-Manutenível: Facilidade em localizar e modificar partes do código.
-Padronizado: Formato de resposta consistente para o front-end.
+* Organizado: Estrutura separada por responsabilidades e entidades.
+* Seguro: Uso de JWT para autenticação e autorização.
+* Manutenível: Facilidade em localizar e modificar partes do código.
+* Padronizado: Formato de resposta consistente para o front-end.
 
 
