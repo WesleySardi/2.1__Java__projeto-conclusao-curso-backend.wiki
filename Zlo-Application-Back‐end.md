@@ -135,6 +135,7 @@ Define as rotas utilizadas no sistema, organizadas por entidade e tipo de permis
 
 Código:
 
+```java
 package org.example.biomedbacktdd.util;
 
 public enum Paths {
@@ -155,12 +156,14 @@ public enum Paths {
         return path;
     }
 }
+```
 
 Roles
 Define os papéis utilizados para controle de acesso no sistema.
 
 Código:
 
+```java
 package org.example.biomedbacktdd.util;
 
 public enum Roles {
@@ -178,12 +181,10 @@ public enum Roles {
         return role;
     }
 }
-
+```
 
 Segue o arquivo .md consolidado com toda a explicação do fluxo do back-end, incluindo as classes Paths e Roles e seu uso no Spring Security.
 
-markdown
-Copiar código
 # Fluxo do Back-end
 
 O back-end do sistema é estruturado de forma modular e organizado em camadas, permitindo fácil manutenção, escalabilidade e separação de responsabilidades.
@@ -216,6 +217,7 @@ public class DependentController {
 Centraliza a lógica de tratamento de exceções e erros.
 Garante que os erros sejam processados de forma consistente e retornados ao cliente com o formato esperado.
 Exemplo:
+
 ```java
 Copiar código
 @ControllerAdvice
@@ -229,7 +231,8 @@ public class ExceptionHandler {
     }
 }
 ```
-3. Service
+
+### Service
 Contém a lógica de negócio principal.
 Processa os dados recebidos pelo Controller, chama os Repositories para interagir com o banco de dados e retorna os resultados.
 Exemplo:
