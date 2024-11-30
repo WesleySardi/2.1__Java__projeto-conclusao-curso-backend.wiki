@@ -74,7 +74,8 @@ public interface DependentRepository extends JpaRepository<Dependent, Long> {
 }
 ```
 
-Divisão de Pastas por Entidades
+### Divisão de Pastas por Entidades
+
 O código está organizado em pastas separadas por entidades, cada uma contendo seus respectivos componentes (Controllers, Services, Repositories, etc.). As entidades incluem:
 
 1. Dependent
@@ -117,6 +118,7 @@ src/
 ```
 
 Segurança com JWT
+
 Todos os endpoints consomem um Token JWT providenciado por um serviço de autenticação externo. O Spring Security é configurado para validar o token e aplicar restrições de acesso com base nos papéis (Roles).
 
 Configuração de Segurança
@@ -130,7 +132,9 @@ http
         .requestMatchers(Paths.RES_COMMONUSER_PATH.getPath() + "/**").hasAnyRole(Roles.RESPONSAVEL.getRole(), Roles.CUIDADOR.getRole(), Roles.ADMIN.getRole());
 
 Classes Utilizadas no Spring Security
+
 Paths
+
 Define as rotas utilizadas no sistema, organizadas por entidade e tipo de permissão.
 
 Código:
@@ -158,7 +162,7 @@ public enum Paths {
 }
 ```
 
-Roles
+### Roles
 Define os papéis utilizados para controle de acesso no sistema.
 
 Código:
@@ -201,6 +205,7 @@ O back-end do sistema é estruturado de forma modular e organizado em camadas, p
 - Encapsula as respostas no `StatusResponseViewModel`, padronizando a comunicação com o front-end.
 
 #### Exemplo:
+
 ```java
 @RestController
 @RequestMapping("/api/dependent")
@@ -213,13 +218,14 @@ public class DependentController {
     }
 }
 ```
-2. Handler
+
+### Handler
+
 Centraliza a lógica de tratamento de exceções e erros.
 Garante que os erros sejam processados de forma consistente e retornados ao cliente com o formato esperado.
 Exemplo:
 
 ```java
-Copiar código
 @ControllerAdvice
 public class ExceptionHandler {
 
@@ -252,7 +258,7 @@ public class DependentService {
 }
 ```
 
-4. Repositories
+### Repositories
 Responsável pela interação com o banco de dados.
 Utiliza a API do JPA para executar consultas e persistir dados.
 
@@ -265,7 +271,7 @@ public interface DependentRepository extends JpaRepository<Dependent, Long> {
 }
 ```
 
-Divisão de Pastas por Entidades
+### Divisão de Pastas por Entidades
 
 O código está organizado em pastas separadas por entidades, cada uma contendo seus respectivos componentes (Controllers, Services, Repositories, etc.). As entidades incluem:
 
@@ -310,10 +316,10 @@ src/
 │   │       └── Roles.java
 ```
 
-Segurança com JWT
+### Segurança com JWT
 Todos os endpoints consomem um Token JWT providenciado por um serviço de autenticação externo. O Spring Security é configurado para validar o token e aplicar restrições de acesso com base nos papéis (Roles).
 
-Configuração de Segurança
+### Configuração de Segurança
 
 ```
 http
@@ -327,10 +333,12 @@ http
 
 Classes Utilizadas no Spring Security
 
-Paths
+### Paths
+
 Define as rotas utilizadas no sistema, organizadas por entidade e tipo de permissão.
 
 Código:
+
 ```java
 package org.example.biomedbacktdd.util;
 
@@ -354,10 +362,12 @@ public enum Paths {
 }
 ```
 
-Roles
+### Roles
+
 Define os papéis utilizados para controle de acesso no sistema.
 
 Código:
+
 ```java
 package org.example.biomedbacktdd.util;
 
@@ -378,11 +388,12 @@ public enum Roles {
 }
 ```
 
-DTO de Retorno Padrão
+### DTO de Retorno Padrão
 
 Todos os endpoints retornam respostas encapsuladas no StatusResponseViewModel. Isso garante uniformidade no formato das respostas enviadas ao front-end.
 
 Exemplo de DTO:
+
 ```java
 public class StatusResponseViewModel<T> {
     private T responseContent;
@@ -395,7 +406,8 @@ public class StatusResponseViewModel<T> {
 }
 ```
 
-Conclusão
+### Conclusão
+
 A divisão modular e as práticas adotadas tornam o sistema mais:
 
 * Organizado: Estrutura separada por responsabilidades e entidades.
