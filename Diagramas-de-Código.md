@@ -1,4 +1,4 @@
-## Fluxo do dependente
+## 1. Fluxo do dependente
 
 ![image](https://github.com/user-attachments/assets/0ae0ecdd-9096-453e-9c99-5cdfb14eb78e)
 
@@ -44,7 +44,7 @@ Este diagrama descreve a estrutura e as interações entre os componentes relaci
 
 ---
 
-**Fluxo de Operações**
+** Fluxo de Operações**
 1. O **DependentController** recebe a requisição de um cliente.
 2. A requisição é delegada ao **DependentHandler**, que interage com o **DependentService**.
 3. O **DependentService** utiliza o **IDependentRepository** para acessar ou manipular dados no repositório.
@@ -58,7 +58,7 @@ Este diagrama descreve a estrutura e as interações entre os componentes relaci
 **Objetivo Geral**
 O diagrama demonstra uma arquitetura limpa e modular, separando responsabilidades entre controle, manipulação de dados e serviços. O uso de exceções específicas e interfaces promove robustez e manutenibilidade no código.
 
-## Fluxo do responsável
+## 2. Fluxo do responsável
 
 ![image](https://github.com/user-attachments/assets/6823b3e0-0b8a-4100-8e33-c486da813d3e)
 
@@ -118,7 +118,7 @@ Este diagrama descreve a estrutura e as interações entre os componentes respon
 **Objetivo Geral**
 Este diagrama demonstra uma arquitetura modular e bem definida, separando claramente responsabilidades e promovendo manutenibilidade. O uso de exceções específicas melhora a robustez do sistema, enquanto a divisão em camadas facilita a escalabilidade e testes.
 
-## 1. Fluxo de armazenamento do dispositivo (Responsável)
+## 3. Fluxo de armazenamento do dispositivo (Responsável)
 
 ![image](https://github.com/user-attachments/assets/babf554a-555d-4a8e-9755-70e3fccb2b46)
 
@@ -164,7 +164,7 @@ Este diagrama apresenta a estrutura e interações entre os componentes respons�
 
 ---
 
-** 2. Fluxo de Operações**
+** Fluxo de Operações**
 1. O **DeviceStorageController** recebe uma requisição do cliente.
 2. A requisição é delegada ao **DeviceStorageHandler**, que interage com o **DeviceStorageService** para processar a operação.
 3. O **DeviceStorageService** utiliza o **IDeviceStorageRepository** para acessar ou modificar dados relacionados ao armazenamento de dispositivos.
@@ -177,7 +177,7 @@ Este diagrama apresenta a estrutura e interações entre os componentes respons�
 **Objetivo Geral**
 Este diagrama demonstra uma estrutura organizada e modular para gerenciar o armazenamento de dispositivos, com foco na separação de responsabilidades e manutenibilidade. A camada de serviço lida com lógica de negócio, enquanto os controladores e handlers gerenciam a comunicação com os clientes e o tratamento de exceções.
 
-## 3. Fluxo de interações do e-mail
+## 4. Fluxo de interações do e-mail
 
 ![image](https://github.com/user-attachments/assets/fab57516-74da-4686-a150-379d02ae1fcd)
 
@@ -284,7 +284,7 @@ Este diagrama descreve a arquitetura dos componentes relacionados ao processamen
 
 ---
 
-** 6. Fluxo de Operações**
+** Fluxo de Operações**
 1. O **EncodingController** recebe uma requisição para criptografar ou descriptografar uma mensagem.
 2. A requisição é encaminhada para o **EncodingHandler**, que delega a operação ao **EncodingService**.
 3. O **EncodingService** processa a mensagem:
@@ -298,7 +298,7 @@ Este diagrama descreve a arquitetura dos componentes relacionados ao processamen
 **Objetivo Geral**
 O diagrama apresenta uma arquitetura modular para operações de codificação e decodificação de mensagens. A separação de responsabilidades entre controladores, handlers e serviços garante uma estrutura organizada, promovendo facilidade de manutenção e escalabilidade.
 
-## 7. Fluxo de Notificação
+## 6. Fluxo de Notificação
 
 ![image](https://github.com/user-attachments/assets/8b7a7ad6-4722-4a07-8dcd-7845ac05561d)
 
@@ -409,7 +409,7 @@ Este diagrama apresenta a arquitetura completa dos componentes responsáveis pel
 **Objetivo Geral**
 Este diagrama demonstra a estrutura completa e modular para gerenciamento de notificações no sistema. Ele promove organização, manutenibilidade e escalabilidade, com uma clara separação de responsabilidades entre controladores, handlers, serviços e repositórios.
 
-## 9. Fluxo de salvar o scan da pulseira
+## 7. Fluxo de salvar o scan da pulseira
 
 ![image](https://github.com/user-attachments/assets/dcda90b5-2832-4e62-8d99-aa433eae5580)
 
@@ -467,7 +467,7 @@ Este diagrama apresenta a arquitetura dos componentes relacionados ao histórico
 **Objetivo Geral**
 Este diagrama descreve uma estrutura organizada para o gerenciamento do histórico de escaneamentos no sistema. A arquitetura modular, com separação clara de responsabilidades, facilita a escalabilidade e a manutenção do código, além de garantir respostas padronizadas e uma experiência consistente para o cliente.
 
-## 11. Fluxo de gerenciamento de SMS
+## 8. Fluxo de gerenciamento de SMS
 
 ![image](https://github.com/user-attachments/assets/50d6e85c-251c-4fff-ac36-f04d0069bcc0)
 
