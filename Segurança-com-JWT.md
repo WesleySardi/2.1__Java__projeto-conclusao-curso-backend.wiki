@@ -1,6 +1,6 @@
 Todos os endpoints consomem um Token JWT providenciado por um serviço de autenticação externo. O Spring Security é configurado para validar o token e aplicar restrições de acesso com base nos papéis (Roles).
 
-### Configuração de Segurança
+### 1. Configuração de Segurança
 
 ```java
 http
@@ -12,7 +12,7 @@ http
         .requestMatchers(Paths.RES_COMMONUSER_PATH.getPath() + "/**").hasAnyRole(Roles.RESPONSAVEL.getRole(), Roles.CUIDADOR.getRole(), Roles.ADMIN.getRole());
 ```
 
-### Paths
+### 2. Paths
 
 Define as rotas utilizadas no sistema, organizadas por entidade e tipo de permissão.
 
@@ -41,7 +41,7 @@ public enum Paths {
 }
 ```
 
-### Roles
+### 3. Roles
 
 Define os papéis utilizados para controle de acesso no sistema.
 
@@ -67,7 +67,7 @@ public enum Roles {
 }
 ```
 
-### DTO de Retorno Padrão
+### 4. DTO de Retorno Padrão
 
 Todos os endpoints retornam respostas encapsuladas no StatusResponseViewModel. Isso garante uniformidade no formato das respostas enviadas ao front-end.
 
