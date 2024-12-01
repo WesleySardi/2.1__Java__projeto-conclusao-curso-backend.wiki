@@ -36,7 +36,7 @@
   - Handlers: Cobertura das chamadas dos endpoints e das exceções.
 - **Evidências**:
 
-![image](https://github.com/user-attachments/assets/56ce97d8-4e82-4c2d-b180-2e516eb3ed3f)
+![image](https://github.com/user-attachments/assets/2f8e31fb-a0ec-4a9c-83f1-4e88c5a4a18c)
 
 ---
 
@@ -44,19 +44,19 @@
 
 1. Visão geral da confiabilidade
 
-![image](https://github.com/user-attachments/assets/e8b19a97-f8a6-4be2-af9b-c88460c335ac)
+![image](https://github.com/user-attachments/assets/0941fd07-c696-4caa-862c-c40329d81569)
 
 2. Visão geral da Segurança
 
-![image](https://github.com/user-attachments/assets/a6e95168-d5a1-4abd-b8f4-4da3e53cf43f)
+![image](https://github.com/user-attachments/assets/8b4796a2-cf39-464a-9faf-a24e4ebca3f6)
 
 3. Visão geral da manutenibilidade
 
-![image](https://github.com/user-attachments/assets/34687c3c-4882-493c-bde3-cad4948808e6)
+![image](https://github.com/user-attachments/assets/e5153b91-7f77-4500-92bc-9459b4718c4c)
 
 4. Issues
 
-![image](https://github.com/user-attachments/assets/61fa8e24-4095-4457-89fd-389b432e6770)
+![image](https://github.com/user-attachments/assets/4a097979-b336-4ee4-9368-6754f26eb195)
 
 ## Boas Práticas e Qualidade de Código
 
