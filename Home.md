@@ -2,7 +2,7 @@ O back-end do sistema é estruturado de forma modular e organizado em camadas, p
 
 ## Estrutura da Wiki
 
-1. [Bem vindo!](1.Home)
+1. [Bem vindo!](1.-Home)
 2. [Visão Geral](2.-Visão-Geral)
 3. [Iniciar a instalação](3.-Iniciar-a-instalação)
 4. [Estrutura de código](4.-Estrutura-do-código)
