@@ -61,12 +61,11 @@
 ## Boas Práticas e Qualidade de Código
 
 - **Atendimento ao SonarCloud**: Durante o desenvolvimento, foram feitas revisões para eliminar **Issues Blocker** e **High**, resultando em um código limpo e eficiente.
-- **Padrão MVC**: A separação de responsabilidades entre camadas melhora a manutenibilidade e facilita a escalabilidade.
 - **DTOs**: Utilização de objetos de transferência de dados para otimizar a comunicação entre o backend e o frontend.
 
 ---
 
 ## Conclusão
 
-As métricas apresentadas demonstram o compromisso com a qualidade durante o desenvolvimento do backend do ZloHub. Combinando alto nível de confiabilidade, segurança e manutenibilidade, o projeto está bem preparado para evoluir e atender a demandas futuras.
+As métricas apresentadas demonstram o compromisso com a qualidade durante o desenvolvimento do backend do ZloTrackband. Combinando alto nível de confiabilidade, segurança e manutenibilidade, o projeto está bem preparado para evoluir e atender a demandas futuras.
 Para mais detalhes, consulte as evidências anexas ou os relatórios completos gerados pelo SonarCloud e Jacoco.
