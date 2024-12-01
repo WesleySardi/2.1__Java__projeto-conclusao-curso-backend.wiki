@@ -1,47 +1,6 @@
 O back-end do sistema é estruturado de forma modular e organizado em camadas, permitindo fácil manutenção, escalabilidade e separação de responsabilidades.
 
-### Divisão de Pastas por Entidades
 
-O código está organizado em pastas separadas por entidades, cada uma contendo seus respectivos componentes (Controllers, Services, Repositories, etc.). As entidades incluem:
-
-1. Dependent
-2. Responsible
-3. DeviceStorage
-4. Email
-5. Sms
-6. Notification
-7. ScanHistory
-
-Exemplo de Estrutura de Pastas:
-
-```
-src/
-├── main/
-│   ├── java/org/example/biomedbacktdd/
-│   │   ├── controllers/
-│   │   │   ├── DependentController.java
-│   │   │   └── ResponsibleController.java
-│   │   ├── handlers/
-│   │   │   └── ExceptionHandler.java
-│   │   ├── services/
-│   │   │   ├── DependentService.java
-│   │   │   └── ResponsibleService.java
-│   │   ├── repositories/
-│   │   │   ├── DependentRepository.java
-│   │   │   └── ResponsibleRepository.java
-│   │   ├── dtos/
-│   │   │   ├── commands/
-│   │   │   │   └── DependentCommand.java
-│   │   │   ├── queries/
-│   │   │   │   └── DependentQuery.java
-│   │   │   ├── results/
-│   │   │   │   └── DependentResult.java
-│   │   │   └── viewmodels/
-│   │   │       └── StatusResponseViewModel.java
-│   │   └── util/
-│   │       ├── Paths.java
-│   │       └── Roles.java
-```
 
 ### Segurança com JWT
 Todos os endpoints consomem um Token JWT providenciado por um serviço de autenticação externo. O Spring Security é configurado para validar o token e aplicar restrições de acesso com base nos papéis (Roles).
