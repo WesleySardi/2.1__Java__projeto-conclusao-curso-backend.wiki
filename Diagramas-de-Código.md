@@ -396,7 +396,7 @@ Este diagrama apresenta a arquitetura completa dos componentes responsáveis pel
 
 ---
 
-** 8. Fluxo de Operações**
+** Fluxo de Operações**
 1. O controlador (`NotificationStorageController`, `NotificationRequestController` ou `NotificationFacadeController`) recebe a requisição do cliente.
 2. A requisição é passada para o handler correspondente (`NotificationStorageHandler`, `NotificationRequestHandler` ou `NotificationFacadeHandler`).
 3. O handler delega a execução ao serviço correspondente (`NotificationStorageService`, `NotificationRequestService` ou `NotificationFacadeService`).
