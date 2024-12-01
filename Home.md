@@ -9,7 +9,7 @@ O back-end do sistema é estruturado de forma modular e organizado em camadas, p
 5. [Diagrama de Código](5.-Diagramas-de-Código)
 6. [Estrutura do Banco de Dados](6.-Estrutura-do-Banco-de-Dados)
 7. [Relatório de Qualidade](7.-Relatório-de-Qualidade)
-7. [Segurança com JWT](8.-Segurança-com-JWT)
-7. [Modelo C4](9.-Modelo-C4)
+8. [Segurança com JWT](8.-Segurança-com-JWT)
+9. [Modelo C4](9.-Modelo-C4)
 
 
