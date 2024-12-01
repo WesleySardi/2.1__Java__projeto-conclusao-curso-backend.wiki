@@ -104,7 +104,7 @@ Este diagrama descreve a estrutura e as interações entre os componentes respon
 
 ---
 
-**Fluxo de Operações**
+** Fluxo de Operações**
 1. O **ResponsibleController** recebe uma requisição do cliente.
 2. A requisição é passada para o **ResponsibleHandler**, que delega a execução para o **ResponsibleService**.
 3. O **ResponsibleService** utiliza o **IResponsibleRepository** para realizar operações com os dados persistidos.
@@ -224,7 +224,7 @@ Este diagrama apresenta a estrutura e as interações entre os componentes relac
 
 ---
 
-** 4. Fluxo de Operações**
+** Fluxo de Operações**
 1. O **EmailController** recebe uma requisição do cliente.
 2. A requisição é passada para o **EmailHandler**, que delega a execução ao **EmailService**.
 3. O **EmailService** utiliza o **IEmailRepository** para acessar ou manipular os dados de e-mails.
@@ -453,7 +453,7 @@ Este diagrama apresenta a arquitetura dos componentes relacionados ao histórico
 
 ---
 
-** 10. Fluxo de Operações**
+** Fluxo de Operações**
 1. O **ScanHistoryController** recebe uma requisição para registrar ou consultar um histórico de escaneamento.
 2. A requisição é encaminhada ao **ScanHistoryHandler**, que delega a operação ao repositório através do **IScanHistoryRepository**.
 3. Os dados são processados:
@@ -521,7 +521,7 @@ Este diagrama apresenta a arquitetura dos componentes responsáveis pelo gerenci
 
 ---
 
-** 12. Fluxo de Operações**
+** Fluxo de Operações**
 1. O **SmsHandlerController** recebe uma requisição de envio ou processamento de SMS.
 2. A requisição é encaminhada ao **SmsHandlerHandler**, que delega a operação ao **SmsHandlerService**.
 3. O **SmsHandlerService** utiliza o **ISmsHandlerRepository** para acessar ou modificar os dados.
