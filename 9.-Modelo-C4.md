@@ -1,4 +1,4 @@
-# Modelagem C4 da Aplicação
+# Modelagem C4 geral
 
 A modelagem C4 é uma abordagem para descrever a arquitetura de software, utilizando quatro níveis de abstração: Contexto, Contêineres, Componentes e Código. Essa técnica ajuda a criar uma visão clara e compreensível do sistema, desde o panorama geral até os detalhes mais técnicos, garantindo alinhamento entre equipes técnicas e não técnicas.
 
