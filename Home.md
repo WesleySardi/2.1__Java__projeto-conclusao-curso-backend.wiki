@@ -12,5 +12,5 @@ O back-end do sistema é estruturado de forma modular e organizado em camadas, p
 7. [Segurança com JWT](8.-Segurança-com-JWT)
 8. [Modelo C4](9.-Modelo-C4-Geral)
 9. [Diagramas de Sistemas](Diagramas-de-Sistemas)
-
+10. [Como contribuir?](‐.-Como-contribuir%3F)
 
