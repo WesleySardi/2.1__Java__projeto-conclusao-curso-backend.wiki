@@ -1,4 +1,4 @@
-O back-end do sistema é estruturado de forma modular e organizado em camadas, permitindo fácil manutenção, escalabilidade e separação de responsabilidades.
+Este é o back-end da aplicação **ZloTrackband**, responsável por gerenciar as funcionalidades relacionadas às pulseiras de auxílio para pessoas dependentes. Ele provê os serviços necessários para autenticação, gerenciamento de dependentes, notificações, histórico de localizações e integração com dispositivos externos.
 
 ## Estrutura da Wiki
 
