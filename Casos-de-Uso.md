@@ -12,7 +12,7 @@
 - **Fluxo Alternativo:**
   - Caso as informações estejam inválidas, o sistema informa o erro e solicita correções.
 - **Pré-condição:** O responsável deve estar autenticado.
-- **Pós-condição:** O dependente é registrado no sistema e pode ser associado a um dispositivo.
+- **Pós-condição:** O dependente é registrado no sistema e pode ser associado a uma pulseira.
 
 ---
 
