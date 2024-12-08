@@ -13,5 +13,6 @@ Este é o back-end da aplicação **ZloTrackband**, responsável por gerenciar a
 8. [Modelo C4](9.-Modelo-C4-Geral)
 10. [Casos de Uso](Casos-de-Uso)
 11. [Diagramas de Sistemas](Diagramas-de-Sistemas)
-12. [Como contribuir?](‐.-Como-contribuir%3F)
+12. [Requisitos Funcionais e Não Funcionais](Requisitos-Funcionais-e-Não-Funcionais)
+13. [Como contribuir?](‐.-Como-contribuir%3F)
 
