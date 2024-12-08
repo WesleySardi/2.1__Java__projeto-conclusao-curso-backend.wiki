@@ -11,6 +11,7 @@ Este é o back-end da aplicação **ZloTrackband**, responsável por gerenciar a
 6. [Relatório de Qualidade](7.-Relatório-de-Qualidade)
 7. [Segurança com JWT](8.-Segurança-com-JWT)
 8. [Modelo C4](9.-Modelo-C4-Geral)
-9. [Diagramas de Sistemas](Diagramas-de-Sistemas)
-10. [Como contribuir?](‐.-Como-contribuir%3F)
+10. [Casos de Uso](Casos-de-Uso)
+11. [Diagramas de Sistemas](Diagramas-de-Sistemas)
+12. [Como contribuir?](‐.-Como-contribuir%3F)
 
