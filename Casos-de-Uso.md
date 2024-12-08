@@ -16,13 +16,13 @@
 
 ---
 
-## UC02 - Consultar Histórico de Escaneamento
+## UC02 - Consultar Histórico de Escaneamento (Notificações)
 **Descrição:** Permitir que responsáveis visualizem o histórico de escaneamentos dos dependentes.
 
 - **Ator Principal:** Responsável.
 - **Fluxo Principal:**
-  1. O responsável seleciona um dependente.
-  2. O sistema exibe o histórico de escaneamentos associados ao dependente.
+  1. O responsável seleciona o ícone de notificações.
+  2. O sistema exibe o histórico de escaneamentos associados ao responsável.
 - **Pré-condição:** O dependente deve estar cadastrado.
 - **Pós-condição:** O histórico de escaneamentos é exibido.
 
@@ -110,16 +110,3 @@
   2. Os dados são codificados utilizando o serviço de codificação.
 - **Pré-condição:** O sistema deve possuir suporte à codificação.
 - **Pós-condição:** Os dados são codificados com sucesso.
-
----
-
-## UC09 - Registrar Logs de Operações
-**Descrição:** Registrar logs para rastreamento de operações no sistema.
-
-- **Ator Principal:** Sistema.
-- **Fluxo Principal:**
-  1. Uma operação crítica é executada (ex.: autenticação ou envio de notificação).
-  2. O sistema registra um log da operação.
-- **Pré-condição:** O sistema deve estar configurado para rastreamento.
-- **Pós-condição:** O log é armazenado para auditoria.
-
